@@ -1,0 +1,12 @@
+# Node
+node_modules/
+dist/
+.env
+rag.db
+*.sqlite
+*.log
+# VSCode
+.vscode/
+# System
+.DS_Store
+Thumbs.db
